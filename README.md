@@ -1,11 +1,10 @@
-## Hi, I'm Daniel 👋
+## Hi, I'm Daniel
 
-Cyber Security graduate (BSc Hons, 2:1, De Montfort University) focused on **blue team / SOC** work: detection engineering, log analysis and incident response.
+Cybersecurity graduate (BSc Hons, 2:1, De Montfort University) focused on **blue team / SOC** work: detection engineering, log analysis and incident response.
 
-- 🛡️ Running a home SOC lab with **Wazuh** and **Splunk**: attacking my own machines, then catching it
-- 🎓 Working towards **CompTIA Security+** and the HTB Academy SOC Analyst path
-- 🐍 Writing small Python security tools
-- 🏴 Ex-member of DMU Hackers (CTFs and hackathons)
+- Running a home SOC lab with **Wazuh** and **Splunk**: attacking my own machines, then catching it
+- Working towards **CompTIA Security+** and the HTB Academy SOC Analyst path
+- Writing small Python security tools
 
 ### Projects
 
@@ -19,4 +18,4 @@ Cyber Security graduate (BSc Hons, 2:1, De Montfort University) focused on **blu
 
 `Wazuh` `Splunk` `Wireshark` `Nmap` `Burp Suite` `John the Ripper` `Kali` `Ubuntu` `VMware` `Python` `Bash` `Git`
 
-📫 [LinkedIn](https://www.linkedin.com/in/daniel-chimdi-oriaku/)
+[LinkedIn](https://www.linkedin.com/in/daniel-chimdi-oriaku/)

@@ -1,4 +1,4 @@
-## Hi, I'm Daniel
+## Hi, I'm Chimdi
 
 Cybersecurity graduate (BSc Hons, 2:1, De Montfort University) focused on **blue team / SOC** work: detection engineering, log analysis and incident response.
 
